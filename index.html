@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Madarasi Moto Accessories – Ride Hard. Upgrade Your Machine.</title>
+  <meta name="description"
+    content="Madarasi Moto Accessories – Salem's premier riding gear store. Helmets, jackets, boots, gloves, LED lights, performance parts, engine oil and more. Visit us at Bangalore Bypass Road, Salem." />
+  <meta name="keywords"
+    content="motorcycle accessories Salem, riding gear Salem, helmets Salem, motorcycle jacket Salem, Madarasi Moto, bike accessories Tamil Nadu" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=1.1" />
+</head>
+
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-m">M</span>
+        <span class="loader-a">A</span>
+      </div>
+      <div class="loader-bar"><span id="loader-fill"></span></div>
+      <p class="loader-text">IGNITING THE EXPERIENCE...</p>
+    </div>
+  </div>
+
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand" id="nav-logo">
+        <div class="nav-brand-row"><span class="brand-M">M</span><span class="brand-rest">ADARASI</span></div>
+        <span class="brand-sub">MOTO ACCESSORIES</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">Garage</a></li>
+        <li><a href="#performance" class="nav-link">Performance</a></li>
+        <li><a href="#gear" class="nav-link">Rider Gear</a></li>
+        <li><a href="#builds" class="nav-link">Builds</a></li>
+        <li><a href="#why-us" class="nav-link">Why Us</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="tel:09994042021" class="nav-cta">Call Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <canvas id="road-canvas"></canvas>
+
+    <!-- Smoke overlay layers -->
+    <div class="smoke-layer smoke-1"></div>
+    <div class="smoke-layer smoke-2"></div>
+    <div class="smoke-layer smoke-3"></div>
+
+    <!-- Speed lines -->
+    <div class="speed-lines" id="speed-lines"></div>
+
+    <!-- Headlight bloom -->
+    <div class="headlight-bloom" id="headlight-bloom"></div>
+
+    <!-- Road image overlay for parallax -->
+    <div class="hero-road-overlay" id="hero-road"></div>
+
+    <!-- Bike silhouette (mix-blend-mode:screen removes black bg) -->
+    <div class="hero-bike" id="hero-bike">
+      <img src="hero_moto.webp?v=1.2" alt="Motorcycle" id="bike-img" class="bike-blend" />
+    </div>
+
+    <!-- Hero content -->
+    <div class="hero-content" id="hero-content">
+      <div class="hero-tag" id="hero-tag">SALEM'S #1 MOTORCYCLE ACCESSORIES STORE</div>
+      <h1 class="hero-title" id="hero-title">
+        <span class="title-madarasi" id="title-madarasi">MADARASI</span>
+        <span class="title-moto" id="title-moto">MOTO ACCESSORIES</span>
+      </h1>
+      <p class="hero-tagline" id="hero-tagline">Ride Hard. Upgrade Your Machine.</p>
+      <div class="hero-buttons" id="hero-buttons">
+        <a href="#performance" class="btn btn-primary" id="hero-btn-explore">
+          <span class="btn-fill"></span><span class="btn-icon">⚡</span> Explore Accessories
+        </a>
+        <a href="tel:09994042021" class="btn btn-outline" id="hero-btn-call">
+          <span class="btn-fill"></span><span class="btn-icon">📞</span> Call Now
+        </a>
+        <a href="#contact" class="btn btn-ghost" id="hero-btn-visit">
+          <span class="btn-fill"></span><span class="btn-icon">📍</span> Visit Store
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-wheel"></div>
+      <span>SCROLL TO ENTER</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / GARAGE INTRO ===== -->
+  <section id="about" class="section garage-section reveal-section">
+    <div class="garage-bg-overlay"></div>
+    <div class="container">
+      <div class="section-tag reveal-up">THE GARAGE</div>
+      <div class="garage-grid">
+        <div class="garage-text reveal-left">
+          <h2 class="section-title">Where Riders Come<br /><span class="neon-red">To Upgrade</span></h2>
+          <p class="garage-desc">
+            Madarasi Moto Accessories is Salem's most trusted destination for everything a rider needs —
+            from premium safety gear to high-performance parts. We've been equipping riders with the
+            best equipment on the road since day one.
+          </p>
+          <p class="garage-desc">
+            Located on the Bangalore Bypass Road, our store is a haven for motorcycle enthusiasts
+            who refuse to settle for average. Every helmet, jacket, and part we carry is chosen
+            with one goal: to make your ride safer, faster, and more legendary.
+          </p>
+          <div class="garage-stats">
+            <div class="stat-item">
+              <span class="stat-num neon-red">500+</span>
+              <span class="stat-label">Products</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num neon-blue">1000+</span>
+              <span class="stat-label">Happy Riders</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num neon-red">10AM</span>
+              <span class="stat-label">Opens Daily</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary mt-2">Find Our Garage</a>
+        </div>
+        <div class="garage-visual reveal-right">
+          <div class="garage-card-wrap">
+            <div class="garage-neon-frame">
+              <div class="garage-img-holder">
+                <img src="hero_road.webp?v=1.2" alt="Madarasi Moto Garage" class="garage-img" />
+                <div class="garage-img-overlay"></div>
+                <div class="garage-badge">
+                  <span>EST.</span>
+                  <span class="badge-year">2020</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-tag tag-1">🏍️ Salem's Best</div>
+          <div class="floating-tag tag-2">⚡ Performance Parts</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PERFORMANCE PARTS ===== -->
+  <section id="performance" class="section reveal-section">
+    <div class="container">
+      <div class="section-tag reveal-up">PERFORMANCE ZONE</div>
+      <h2 class="section-title text-center reveal-up">Performance <span class="neon-red">Parts</span></h2>
+      <p class="section-subtitle reveal-up">Upgrade every inch of your machine with elite-grade components</p>
+
+      <div class="products-grid">
+
+        <div class="product-card reveal-up" style="--delay:0.0s">
+          <div class="product-img-wrap">
+            <img src="exhaust.webp?v=1.2" alt="Performance Exhaust" class="product-img" />
+            <div class="product-shine"></div>
+            <div class="product-overlay">
+              <span class="product-tag">BESTSELLER</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Performance Exhausts</h3>
+            <p>Full-bore sound, maximum flow and chrome-finished glory</p>
+            <div class="product-footer">
+              <span class="product-badge">In Stock</span>
+              <a href="tel:09994042021" class="product-cta">Enquire →</a>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="product-card reveal-up" style="--delay:0.1s">
+          <div class="product-img-wrap">
+            <img src="lights.webp?v=1.2" alt="LED Lights" class="product-img" />
+            <div class="product-shine"></div>
+            <div class="product-overlay">
+              <span class="product-tag">HOT</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>LED & Auxiliary Lights</h3>
+            <p>Slice through the night. High-lumen LED headlights &amp; DRL kits</p>
+            <div class="product-footer">
+              <span class="product-badge">In Stock</span>
+              <a href="tel:09994042021" class="product-cta">Enquire →</a>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="product-card reveal-up" style="--delay:0.2s">
+          <div class="product-img-wrap">
+            <div class="svg-art-wrap oil-art">
+              <img src="engine_oil.webp?v=1.2" alt="Premium Engine Oil" class="product-img" />
+            </div>
+            <div class="product-shine"></div>
+          </div>
+          <div class="product-info">
+            <h3>Premium Engine Oils</h3>
+            <p>Keep your engine alive. Synthetic &amp; semi-synthetic for all bikes</p>
+            <div class="product-footer">
+              <span class="product-badge">In Stock</span>
+              <a href="tel:09994042021" class="product-cta">Enquire →</a>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="product-card reveal-up" style="--delay:0.3s">
+          <div class="product-img-wrap">
+            <div class="svg-art-wrap paddock-art">
+              <img src="paddock_stand.webp?v=1.2" alt="Paddock Stand" class="product-img" />
+            </div>
+            <div class="product-shine"></div>
+          </div>
+          <div class="product-info">
+            <h3>Paddock Stands</h3>
+            <p>Professional garage-grade rear &amp; front paddock stands</p>
+            <div class="product-footer">
+              <span class="product-badge">In Stock</span>
+              <a href="tel:09994042021" class="product-cta">Enquire →</a>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="product-card reveal-up" style="--delay:0.4s">
+          <div class="product-img-wrap">
+              <img src="pad.webp?v=1.2" alt="Tank Pad" class="product-img" />
+            <div class="product-shine"></div>
+          </div>
+          <div class="product-info">
+            <h3>Tank Pads &amp; Guards</h3>
+            <p>Protect &amp; style your tank with premium 3D molded pads</p>
+            <div class="product-footer">
+              <span class="product-badge">In Stock</span>
+              <a href="tel:09994042021" class="product-cta">Enquire →</a>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="product-card reveal-up" style="--delay:0.5s">
+          <div class="product-img-wrap">
+              <img src="ecu.webp?v=1.2" alt="Performance ECU" class="product-img" />
+            <div class="product-shine"></div>
+          </div>
+          <div class="product-info">
+            <h3>Performance Tuning</h3>
+            <p>ECU tuning, air filters, carb jets and more for peak output</p>
+            <div class="product-footer">
+              <span class="product-badge">In Stock</span>
+              <a href="tel:09994042021" class="product-cta">Enquire →</a>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RIDER GEAR ===== -->
+  <section id="gear" class="section gear-section reveal-section">
+    <div class="gear-bg-stripe"></div>
+    <div class="container">
+      <div class="section-tag reveal-up">RIDER ARMOR</div>
+      <h2 class="section-title text-center reveal-up">Rider <span class="neon-blue">Gear</span></h2>
+      <p class="section-subtitle reveal-up">Because protection is non-negotiable on every ride</p>
+
+      <div class="gear-showcase">
+        <div class="gear-card reveal-up" style="--delay:0s">
+          <div class="gear-img-wrap">
+            <img src="helmet.webp?v=1.2" alt="Motorcycle Helmets" class="gear-img" />
+            <div class="gear-shine"></div>
+          </div>
+          <div class="gear-info">
+            <div class="gear-icon">🪖</div>
+            <h3>Helmets</h3>
+            <p>Full-face, half-face, modular — ISI &amp; DOT certified brands</p>
+            <a href="tel:09994042021" class="btn btn-sm btn-primary">Shop Now</a>
+          </div>
+        </div>
+
+        <div class="gear-card reveal-up" style="--delay:0.15s">
+          <div class="gear-img-wrap">
+            <img src="jacket.webp?v=1.2" alt="Riding Jackets" class="gear-img" />
+            <div class="gear-shine"></div>
+          </div>
+          <div class="gear-info">
+            <div class="gear-icon">🧥</div>
+            <h3>Riding Jackets</h3>
+            <p>CE-rated armor, mesh &amp; leather, built for speed &amp; style</p>
+            <a href="tel:09994042021" class="btn btn-sm btn-primary">Shop Now</a>
+          </div>
+        </div>
+
+        <div class="gear-card reveal-up" style="--delay:0.3s">
+          <div class="gear-img-wrap">
+              <img src="boots.webp?v=1.2" alt="Motorcycle Boots" class="gear-img" />
+            <div class="gear-shine"></div>
+          </div>
+          <div class="gear-info">
+            <svg class="gear-svg-icon" viewBox="0 0 24 24">
+              <path d="M4 19h16v2H4zm14-8h-2V9h-4v2H4l2 6h14l-2-6z" fill="#ff2020" />
+            </svg>
+            <h3>Riding Boots</h3>
+            <p>Ankle-guard, waterproof &amp; touring boots for all terrain</p>
+            <a href="tel:09994042021" class="btn btn-sm btn-primary">Shop Now</a>
+          </div>
+        </div>
+
+        <div class="gear-card reveal-up" style="--delay:0.45s">
+          <div class="gear-img-wrap">
+              <img src="gloves.webp?v=1.2" alt="Riding Gloves" class="gear-img" />
+            <div class="gear-shine"></div>
+          </div>
+          <div class="gear-info">
+            <svg class="gear-svg-icon" viewBox="0 0 24 24">
+              <path
+                d="M21 6c0-1.1-.9-2-2-2H5C3.9 4 3 4.9 3 6v4c1.1 0 2 .9 2 2s-.9 2-2 2v4c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-4c-1.1 0-2-.9-2-2s.9-2 2-2V6z"
+                fill="#00c3ff" />
+            </svg>
+            <h3>Riding Gloves</h3>
+            <p>Carbon knuckle protection, touchscreen compatible, all weather</p>
+            <a href="tel:09994042021" class="btn btn-sm btn-primary">Shop Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Safety Banner -->
+      <div class="safety-banner reveal-up">
+        <div class="safety-icon">🛡️</div>
+        <div class="safety-text">
+          <strong>ATGATT — All The Gear, All The Time</strong>
+          <span>We carry only certified safety gear. Ride protected. Ride legendary.</span>
+        </div>
+        <a href="tel:09994042021" class="btn btn-outline">Call For Advice</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POPULAR BUILDS ===== -->
+  <section id="builds" class="section builds-section reveal-section">
+    <div class="container">
+      <div class="section-tag reveal-up">POPULAR BUILDS</div>
+      <h2 class="section-title text-center reveal-up">Bike <span class="neon-red">Setups</span></h2>
+      <p class="section-subtitle reveal-up">Complete accessory bundles for your machine</p>
+
+      <div class="builds-grid">
+
+        <div class="build-card reveal-up" style="--delay:0s">
+          <div class="build-header">
+            <div class="build-bike-img">
+              <img src="hero_moto.webp?v=1.2" alt="Street Fighter Build" />
+              <div class="build-img-glow red"></div>
+            </div>
+            <div class="build-badge neon-red-badge">STREET FIGHTER</div>
+          </div>
+          <div class="build-body">
+            <h3>Urban Street Build</h3>
+            <p class="build-sub">Perfect for city riders who want to stand out</p>
+            <ul class="build-list">
+              <li><span class="check-icon">✔</span> LED Auxiliary Lights</li>
+              <li><span class="check-icon">✔</span> Aftermarket Exhaust</li>
+              <li><span class="check-icon">✔</span> Tank Pad + Mirrors</li>
+              <li><span class="check-icon">✔</span> Full-Face Helmet</li>
+              <li><span class="check-icon red">✔</span> Riding Jacket + Gloves</li>
+            </ul>
+            <a href="tel:09994042021" class="btn btn-primary w-full mt-2">Build This Setup</a>
+          </div>
+        </div>
+
+        <div class="build-card featured-build reveal-up" style="--delay:0.15s">
+          <div class="featured-label">⭐ MOST POPULAR</div>
+          <div class="build-header">
+            <div class="build-bike-img">
+              <img src="hero_moto.webp?v=1.2" alt="Touring Build" />
+              <div class="build-img-glow blue"></div>
+            </div>
+            <div class="build-badge neon-blue-badge">TOURER</div>
+          </div>
+          <div class="build-body">
+            <h3>Long Distance Tourer</h3>
+            <p class="build-sub">Built for epic road trips and open highways</p>
+            <ul class="build-list">
+              <li><span class="check-icon">✔</span> Modular Touring Helmet</li>
+              <li><span class="check-icon">✔</span> Waterproof Jacket + Pants</li>
+              <li><span class="check-icon">✔</span> GPS Mount + USB Charger</li>
+              <li><span class="check-icon">✔</span> Touring Boots</li>
+              <li><span class="check-icon blue">✔</span> Premium Engine Oil Kit</li>
+            </ul>
+            <a href="tel:09994042021" class="btn btn-primary w-full mt-2">Build This Setup</a>
+          </div>
+        </div>
+
+        <div class="build-card reveal-up" style="--delay:0.3s">
+          <div class="build-header">
+            <div class="build-bike-img">
+              <img src="hero_moto.webp?v=1.2" alt="Track Build" />
+              <div class="build-img-glow red"></div>
+            </div>
+            <div class="build-badge neon-red-badge">PERFORMANCE</div>
+          </div>
+          <div class="build-body">
+            <h3>Track Day Build</h3>
+            <p class="build-sub">Maximum performance for spirited riding</p>
+            <ul class="build-list">
+              <li><span class="check-icon">✔</span> Performance Exhaust</li>
+              <li><span class="check-icon">✔</span> Air Filter Upgrade</li>
+              <li><span class="check-icon">✔</span> Paddock Stand Set</li>
+              <li><span class="check-icon">✔</span> Full Leather Suit</li>
+              <li><span class="check-icon red">✔</span> Race-spec Gloves + Boots</li>
+            </ul>
+            <a href="tel:09994042021" class="btn btn-primary w-full mt-2">Build This Setup</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section id="why-us" class="section why-section reveal-section">
+    <div class="why-bg-grid"></div>
+    <div class="container">
+      <div class="section-tag reveal-up">TRUST & LOYALTY</div>
+      <h2 class="section-title text-center reveal-up">Why Riders <span class="neon-blue">Choose Us</span></h2>
+
+      <div class="trust-grid">
+        <div class="trust-card reveal-up" style="--delay:0s">
+          <div class="trust-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M30 5L38 22H56L42 33L47 50L30 39L13 50L18 33L4 22H22Z" stroke="#ff2020" stroke-width="2"
+                fill="#ff202015" />
+              <path d="M30 14L35 25H46L37 31L40 43L30 36L20 43L23 31L14 25H25Z" fill="#ff2020" opacity=".3" />
+              <circle cx="30" cy="30" r="6" fill="#ff2020" opacity=".6" />
+            </svg>
+          </div>
+          <h3>Genuine Products</h3>
+          <p>Every product is 100% authentic. We stock only certified brands — no counterfeits, ever.</p>
+        </div>
+        <div class="trust-card reveal-up" style="--delay:0.1s">
+          <div class="trust-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="30" r="24" stroke="#ff2020" stroke-width="2" stroke-dasharray="4 3"
+                fill="#ff202010" />
+              <circle cx="30" cy="30" r="14" stroke="#ff2020" stroke-width="2" fill="#ff202018" />
+              <circle cx="30" cy="30" r="5" fill="#ff2020" />
+              <line x1="30" y1="6" x2="30" y2="14" stroke="#ff2020" stroke-width="2" />
+              <line x1="54" y1="30" x2="46" y2="30" stroke="#ff2020" stroke-width="2" />
+              <line x1="30" y1="54" x2="30" y2="46" stroke="#ff2020" stroke-width="2" />
+              <line x1="6" y1="30" x2="14" y2="30" stroke="#ff2020" stroke-width="2" />
+            </svg>
+          </div>
+          <h3>Expert Advice</h3>
+          <p>Our team are riders. We guide you to the right gear for your riding style and budget.</p>
+        </div>
+        <div class="trust-card reveal-up" style="--delay:0.2s">
+          <div class="trust-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="12" y="18" width="36" height="28" rx="4" stroke="#ff2020" stroke-width="2" fill="#ff202015" />
+              <path d="M22 18v-4a8 8 0 0116 0v4" stroke="#ff2020" stroke-width="2" fill="none" />
+              <text x="30" y="36" text-anchor="middle" font-family="'Orbitron',monospace" font-size="10" fill="#ff2020"
+                letter-spacing="1">₹</text>
+              <circle cx="30" cy="33" r="7" stroke="#ff2020" stroke-width="1.5" fill="#ff202020" />
+            </svg>
+          </div>
+          <h3>Best Prices in Salem</h3>
+          <p>Competitive pricing on all products. We beat any local price — guaranteed.</p>
+        </div>
+        <div class="trust-card reveal-up" style="--delay:0.3s">
+          <div class="trust-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M38 10a8 8 0 00-11.3 11.3l2.4 2.4-18 18 3.2 3.2 18-18 2.4 2.4A8 8 0 0038 10z" stroke="#ff2020"
+                stroke-width="2" fill="#ff202015" />
+              <circle cx="35" cy="15" r="4" fill="#ff2020" opacity=".5" />
+              <line x1="18" y1="38" x2="22" y2="42" stroke="#ff2020" stroke-width="2" />
+              <rect x="8" y="42" width="16" height="10" rx="2" stroke="#ff2020" stroke-width="1.5" fill="#ff202015" />
+            </svg>
+          </div>
+          <h3>Installation Support</h3>
+          <p>We help you install and set up accessories — from lights to exhausts — at the store.</p>
+        </div>
+        <div class="trust-card reveal-up" style="--delay:0.4s">
+          <div class="trust-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="20" width="40" height="32" rx="3" stroke="#ff2020" stroke-width="2" fill="#ff202015" />
+              <path d="M18 20v-5a12 12 0 0124 0v5" stroke="#ff2020" stroke-width="2" fill="none" />
+              <line x1="10" y1="30" x2="50" y2="30" stroke="#ff2020" stroke-width="1" opacity=".4" />
+              <rect x="24" y="33" width="12" height="10" rx="2" fill="#ff2020" opacity=".5" />
+              <line x1="30" y1="30" x2="30" y2="33" stroke="#ff2020" stroke-width="1.5" />
+            </svg>
+          </div>
+          <h3>Huge Inventory</h3>
+          <p>500+ products across gear, performance, lighting and safety accessories always in stock.</p>
+        </div>
+        <div class="trust-card reveal-up" style="--delay:0.5s">
+          <div class="trust-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M30 48s-20-12-20-26a10 10 0 0120-4 10 10 0 0120 4c0 14-20 26-20 26z" stroke="#ff2020"
+                stroke-width="2" fill="#ff202015" />
+              <path d="M30 44s-14-8.5-14-20a6 6 0 0114-3 6 6 0 0114 3c0 11.5-14 20-14 20z" fill="#ff202030" />
+              <circle cx="30" cy="28" r="4" fill="#ff2020" opacity=".7" />
+            </svg>
+          </div>
+          <h3>Rider Community</h3>
+          <p>We're not just a store — join 1000+ Salem riders who are part of the Madarasi family.</p>
+        </div>
+      </div>
+
+      <!-- Reviews -->
+      <div class="reviews-section">
+        <h3 class="reviews-title reveal-up">What Riders Say</h3>
+        <div class="reviews-track-wrap">
+          <div class="reviews-track" id="reviews-track">
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Best helmet collection in Salem! Got my Steelbird SBA-21 at an unbeatable price.
+                The staff really knows their stuff."</p>
+              <div class="review-author">
+                <div class="review-avatar">R</div>
+                <div>
+                  <strong>Rajan M.</strong>
+                  <span>Royal Enfield Rider</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Got my full riding kit — jacket, gloves, boots — everything from Madarasi. Amazing
+                quality products and honest pricing!"</p>
+              <div class="review-author">
+                <div class="review-avatar">S</div>
+                <div>
+                  <strong>Selvam K.</strong>
+                  <span>KTM Duke 390 Owner</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Madarasi helped me build my Pulsar NS200 with LED lights and tank pads. Looks
+                absolutely stunning now. Highly recommend!"</p>
+              <div class="review-author">
+                <div class="review-avatar">A</div>
+                <div>
+                  <strong>Aravind P.</strong>
+                  <span>Bajaj NS200 Rider</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Perfect store for motorcycle accessories in Salem. Got paddock stands and engine
+                oil. Fair prices and fast service!"</p>
+              <div class="review-author">
+                <div class="review-avatar">M</div>
+                <div>
+                  <strong>Muthu V.</strong>
+                  <span>Honda CB300R Owner</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"They have top brands for helmets. Got my Axor helmet here. Very professional and
+                passionate team. Love this place!"</p>
+              <div class="review-author">
+                <div class="review-avatar">P</div>
+                <div>
+                  <strong>Priya L.</strong>
+                  <span>Yamaha R15 Rider</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="reviews-dots" id="reviews-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VISIT THE GARAGE / CONTACT ===== -->
+  <section id="contact" class="section contact-section reveal-section">
+    <div class="container">
+      <div class="section-tag reveal-up">FIND US</div>
+      <h2 class="section-title text-center reveal-up">Visit The <span class="neon-red">Garage</span></h2>
+
+      <div class="contact-grid">
+        <!-- Info cards -->
+        <div class="contact-info reveal-left">
+          <div class="info-card">
+            <div class="info-icon">📍</div>
+            <div class="info-details">
+              <h4>Location</h4>
+              <p>242B, Bangalore Bypass Road,<br />Periyakondalampatty, Kondalampatti,<br />Salem, Tamil Nadu 636010</p>
+              <a href="https://share.google/FQNfQjZuOhXfnYWjF" target="_blank" rel="noopener" class="info-link">Open in
+                Google Maps →</a>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon">📞</div>
+            <div class="info-details">
+              <h4>Phone</h4>
+              <p><a href="tel:09994042021" class="info-phone">099940 42021</a></p>
+              <span class="info-sub">Call / WhatsApp for orders</span>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon">🕐</div>
+            <div class="info-details">
+              <h4>Store Hours</h4>
+              <p>Opens at <strong class="neon-red">10:00 AM</strong> daily</p>
+              <span class="info-sub">Monday – Sunday</span>
+            </div>
+          </div>
+
+          <!-- Social links -->
+          <div class="social-links-wrap">
+            <h4 class="social-title">Follow Our Ride</h4>
+            <div class="social-links">
+              <a href="https://www.instagram.com/madarasimotoaccessories/" target="_blank" rel="noopener"
+                class="social-btn insta" id="social-insta">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                </svg>
+                Instagram
+              </a>
+              <a href="https://www.facebook.com/madarasiaccessories" target="_blank" rel="noopener"
+                class="social-btn fb" id="social-fb">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+                Facebook
+              </a>
+              <a href="https://www.youtube.com/@Madarasivlogs" target="_blank" rel="noopener" class="social-btn yt"
+                id="social-yt">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                </svg>
+                YouTube
+              </a>
+              <a href="https://share.google/FQNfQjZuOhXfnYWjF" target="_blank" rel="noopener" class="social-btn gmaps"
+                id="social-maps">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C8.102 0 4 3.115 4 8.5c0 4.82 6.693 13.054 7.574 14.2.204.268.577.268.781 0C13.237 21.554 20 13.318 20 8.5 20 3.115 15.898 0 12 0zm0 12a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" />
+                </svg>
+                Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map embed -->
+        <div class="contact-map reveal-right">
+          <div class="map-wrap">
+            <div class="map-delivery-bike">🛵</div>
+            <iframe title="Madarasi Moto Accessories Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.2!2d78.14!3d11.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDM2JzAwLjAiTiA3OMKwMDgnMjQuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="map-overlay">
+              <a href="https://share.google/FQNfQjZuOhXfnYWjF" target="_blank" rel="noopener" class="btn btn-primary">
+                📍 Open Full Map
+              </a>
+            </div>
+          </div>
+
+          <!-- WhatsApp CTA -->
+          <div class="whatsapp-cta reveal-up">
+            <div class="wa-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+              </svg>
+            </div>
+            <div class="wa-text">
+              <strong>Chat on WhatsApp</strong>
+              <span>Quick replies on orders &amp; queries</span>
+            </div>
+            <a href="https://wa.me/919994042021" target="_blank" rel="noopener" class="btn btn-whatsapp"
+              id="whatsapp-btn">Chat Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="nav-brand-row"><span class="brand-M">M</span><span class="brand-rest">ADARASI</span></div>
+            <span class="footer-tagline-small">MOTO ACCESSORIES</span>
+          </div>
+          <p class="footer-desc">Salem's premier motorcycle accessories store — helmets, jackets, boots, gloves, lights,
+            performance parts and more.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/madarasimotoaccessories/" target="_blank" rel="noopener"
+              aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/madarasiaccessories" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <a href="https://www.youtube.com/@Madarasivlogs" target="_blank" rel="noopener" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#performance">Performance Parts</a></li>
+            <li><a href="#gear">Rider Gear</a></li>
+            <li><a href="#builds">Popular Builds</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#contact">Visit Store</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#gear">Helmets</a></li>
+            <li><a href="#gear">Riding Jackets</a></li>
+            <li><a href="#gear">Riding Boots</a></li>
+            <li><a href="#gear">Gloves</a></li>
+            <li><a href="#performance">LED Lights</a></li>
+            <li><a href="#performance">Exhausts</a></li>
+            <li><a href="#performance">Engine Oils</a></li>
+            <li><a href="#performance">Tank Pads</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact-col">
+          <h4>Contact</h4>
+          <p>📍 242B, Bangalore Bypass Road,<br />Kondalampatti, Salem – 636010</p>
+          <p>📞 <a href="tel:09994042021">099940 42021</a></p>
+          <p>🕐 Opens at 10 AM Daily</p>
+          <a href="tel:09994042021" class="btn btn-primary mt-2">Call Now</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Madarasi Moto Accessories. All rights reserved.</p>
+        <p class="footer-credit">Salem's Riders Trust Madarasi 🏍️</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/919994042021" target="_blank" rel="noopener" class="float-whatsapp" id="float-wa"
+    aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+    </svg>
+    <span class="float-wa-pulse"></span>
+  </a>
+
+  <!-- Call floating button -->
+  <a href="tel:09994042021" class="float-call" id="float-call" aria-label="Call Now">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+    </svg>
+  </a>
+
+  <script src="script.js?v=1.1"></script>
+</body>
+
+</html>
